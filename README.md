@@ -1,6 +1,6 @@
 <img src="banner.svg" width="100%" alt="Benjamin Musyoki, Data Analyst and AI Evaluation Specialist. I find what the data says, and check that it's true.">
 
-I'm a data analyst and AI evaluation specialist in Nairobi, Kenya. I clean and analyse data with SQL, Python, Excel and Power BI, and I review AI responses for accuracy. My degree is in Applied Statistics with Computing from Moi University, and I'm continuing with master's study in data science.
+I'm a data analyst and AI evaluation specialist in Nairobi, Kenya. I clean and analyse data with SQL, Python, Excel and Power BI, and I review AI responses for accuracy. My degree is in Applied Statistics with Computing from Moi University.
 
 **[See my portfolio](https://benjaminmusyoki-github-io.vercel.app/)** &nbsp;·&nbsp; **[View my resume](https://benjaminmusyoki-github-io.vercel.app/Benjamin-Musyoki-Resume.pdf)** &nbsp;·&nbsp; **[Connect on LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/)**
 
