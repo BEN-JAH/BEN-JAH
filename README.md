@@ -6,11 +6,11 @@ I'm a data analyst and AI evaluation specialist in Nairobi, Kenya. I clean and a
 
 ## Projects
 
-**[COVID-19 analysis](https://github.com/BEN-JAH/portfolioprojects/blob/main/covid%20portfolio%20project.sql)**<br>
+**[COVID-19 analysis](https://github.com/BEN-JAH/portfolioprojects/tree/main/covid-19-analysis)**<br>
 Compares cases, deaths and vaccinations with population, by country and over time.<br>
 *SQL Server: joins, window functions, CTEs and views*
 
-**[Nashville housing data cleaning](https://github.com/BEN-JAH/portfolioprojects/blob/main/nashvillehousing%20project.sql)**<br>
+**[Nashville housing data cleaning](https://github.com/BEN-JAH/portfolioprojects/tree/main/nashville-housing-cleaning)**<br>
 Fills in missing addresses, splits address fields, makes labels consistent and removes duplicate sales.<br>
 *SQL Server: self joins, string functions and `ROW_NUMBER`*
 
