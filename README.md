@@ -35,7 +35,7 @@ I analyse data from spreadsheets, databases and APIs, build Power BI dashboards,
 ## Training
 
 - [Data Science and Artificial Intelligence](https://benjaminmusyoki-github-io.vercel.app/certificates/data-science-and-ai-2024.pdf), Adanian Labs, AI Centre of Excellence Africa and KCB Foundation (2024)
-- [Introduction to Python for Data Science](https://benjaminmusyoki-github-io.vercel.app/certificates/python-2024.pdf), Moi University (2024)
+- [Python](https://benjaminmusyoki-github-io.vercel.app/certificates/python-2024.pdf), with Distinction, Moi University Science Students Association (2024)
 - Excel Skills for Business, Coursera (2023)
 - [Software Development](https://benjaminmusyoki-github-io.vercel.app/certificates/software-development-2022.pdf), Power Learn Project (2022)
 
