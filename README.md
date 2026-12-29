@@ -2,7 +2,7 @@
 
 I'm a data analyst and AI evaluation specialist in Nairobi, Kenya. I clean and analyse data with SQL, Python, Excel and Power BI, and I review AI responses for accuracy. My degree is in Applied Statistics with Computing from Moi University.
 
-**[See my portfolio](https://benjaminmusyoki-github-io.vercel.app/)** &nbsp;·&nbsp; **[View my resume](https://benjaminmusyoki-github-io.vercel.app/Benjamin-Musyoki-Resume.pdf)** &nbsp;·&nbsp; **[Connect on LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/)**
+**[See my portfolio](https://benmusyoki.vercel.app/)** &nbsp;·&nbsp; **[View my resume](https://benmusyoki.vercel.app/Benjamin-Musyoki-Resume.pdf)** &nbsp;·&nbsp; **[Connect on LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/)**
 
 ## Projects
 
@@ -34,9 +34,9 @@ I analyse data from spreadsheets, databases and APIs, build Power BI dashboards,
 
 ## Training
 
-- [Data Science and Artificial Intelligence](https://benjaminmusyoki-github-io.vercel.app/certificates/data-science-and-ai-2024.pdf), Adanian Labs, AI Centre of Excellence Africa and KCB Foundation (2024)
-- [Python](https://benjaminmusyoki-github-io.vercel.app/certificates/python-2024.pdf), with Distinction, Moi University Science Students Association (2024)
+- [Data Science and Artificial Intelligence](https://benmusyoki.vercel.app/certificates/data-science-and-ai-2024.pdf), Adanian Labs, AI Centre of Excellence Africa and KCB Foundation (2024)
+- [Python](https://benmusyoki.vercel.app/certificates/python-2024.pdf), with Distinction, Moi University Science Students Association (2024)
 - Excel Skills for Business, Coursera (2023)
-- [Software Development](https://benjaminmusyoki-github-io.vercel.app/certificates/software-development-2022.pdf), Power Learn Project (2022)
+- [Software Development](https://benmusyoki.vercel.app/certificates/software-development-2022.pdf), Power Learn Project (2022)
 
 I'm open to remote work. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/).
