@@ -39,4 +39,4 @@ I analyse data from spreadsheets, databases and APIs, build Power BI dashboards,
 - Excel Skills for Business, Coursera (2023)
 - [Software Development](https://benmusyoki.vercel.app/certificates/software-development-2022.pdf), Power Learn Project (2022)
 
-I'm open to remote work. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/).
+I'm open to data analyst and AI evaluation work. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/).
