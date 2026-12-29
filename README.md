@@ -1,6 +1,6 @@
 <img src="banner-3d.svg" width="100%" alt="Benjamin Musyoki, Data Analyst and AI Evaluation Specialist. I find what the data says, and check that it's true.">
 
-I'm a data analyst and AI evaluation specialist in Nairobi, Kenya. I clean and analyse data with SQL, Python, Excel and Power BI, and I review AI responses for accuracy. My degree is in Applied Statistics with Computing from Moi University.
+I'm a data analyst and AI evaluation specialist. I clean and analyse data with SQL, Python, Excel and Power BI, and I review AI responses for accuracy. My degree is in Applied Statistics with Computing from Moi University.
 
 **[See my portfolio](https://benmusyoki.vercel.app/)** &nbsp;·&nbsp; **[View my resume](https://benmusyoki.vercel.app/Benjamin-Musyoki-Resume.pdf)** &nbsp;·&nbsp; **[Connect on LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/)**
 
@@ -39,4 +39,4 @@ I analyse data from spreadsheets, databases and APIs, build Power BI dashboards,
 - Excel Skills for Business, Coursera (2023)
 - [Software Development](https://benmusyoki.vercel.app/certificates/software-development-2022.pdf), Power Learn Project (2022)
 
-I'm open to data analyst and AI evaluation work. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/).
+I'm open to data analyst and AI evaluation opportunities worldwide. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/).
