@@ -15,8 +15,12 @@ Fills in missing addresses, splits address fields, makes labels consistent and r
 *SQL Server: self joins, string functions and `ROW_NUMBER`*
 
 **[Customer and sales report](https://github.com/BEN-JAH/customer-and-sales-report)**<br>
-Compares average order quantity, amount due and discounts across customers on one page.<br>
+Shows who buys the most, who sells the most and which products bring in the money, on two pages.<br>
 *Power BI with AdventureWorks data*
+
+**Power BI dashboards: [bank loans](https://github.com/BEN-JAH/benjaminmusyoki.github.io/tree/main/projects/bank-loan-report), [road accidents](https://github.com/BEN-JAH/benjaminmusyoki.github.io/tree/main/projects/road-accidents), [hotel performance](https://github.com/BEN-JAH/benjaminmusyoki.github.io/tree/main/projects/hotel-performance) and [toy store sales](https://github.com/BEN-JAH/benjaminmusyoki.github.io/tree/main/projects/toy-store-sales)**<br>
+Each one has pictures of its pages and the Power BI file to download.<br>
+*Power BI: data modelling and DAX measures*
 
 ## What I do now
 
